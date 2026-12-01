@@ -20,13 +20,9 @@
         "type": "context-bar",
         "color": "hex:c099ff",
         "rawValue": true
-      },
-      {
-        "id": "s2",
-        "type": "custom-text",
-        "customText": "  │  ",
-        "color": "hex:4a5068"
-      },
+      }
+    ],
+    [
       {
         "id": "b",
         "type": "custom-text",
@@ -92,7 +88,6 @@
         "rawValue": true
       }
     ],
-    [],
     []
   ],
   "flexMode": "full",
