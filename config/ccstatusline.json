@@ -3,96 +3,129 @@
   "lines": [
     [
       {
-        "id": "1",
+        "id": "m",
         "type": "model",
-        "color": "hex:e2e6f0",
-        "bold": true,
-        "rawValue": true
+        "color": "hex:c9ccd6"
       },
       {
-        "id": "s1",
+        "id": "g1",
         "type": "custom-text",
-        "customText": "  │  ",
-        "color": "hex:4a5068"
+        "customText": " "
       },
       {
-        "id": "9",
+        "id": "cb",
         "type": "context-bar",
-        "color": "hex:c099ff",
-        "rawValue": true
+        "color": "hex:f5b8ff",
+        "backgroundColor": "hex:a626a4",
+        "rawValue": true,
+        "metadata": {
+          "display": "slider-only"
+        }
+      },
+      {
+        "id": "g2",
+        "type": "custom-text",
+        "customText": " "
+      },
+      {
+        "id": "cp",
+        "type": "context-percentage",
+        "color": "hex:c9ccd6",
+        "rawValue": true,
+        "numberFormat": {
+          "style": "whole"
+        }
       }
     ],
     [
       {
-        "id": "b",
-        "type": "custom-text",
-        "customText": " 5h ",
-        "color": "hex:a6d189",
-        "bold": false,
-        "backgroundColor": "hex:2a3326"
-      },
-      {
-        "id": "gb",
-        "type": "custom-text",
-        "customText": " "
-      },
-      {
-        "id": "11",
-        "type": "session-usage",
-        "color": "hex:a6d189",
-        "rawValue": true
-      },
-      {
-        "id": "c",
-        "type": "custom-text",
-        "customText": " ↻ ",
-        "color": "hex:6b7394"
-      },
-      {
-        "id": "12",
-        "type": "reset-timer",
-        "color": "hex:e5c890",
-        "rawValue": true
-      },
-      {
-        "id": "s3",
-        "type": "custom-text",
-        "customText": "    │    ",
-        "color": "hex:4a5068"
-      },
-      {
         "id": "d",
-        "type": "custom-text",
-        "customText": " 7d ",
-        "color": "hex:85c1dc",
-        "bold": false,
-        "backgroundColor": "hex:22323b"
+        "type": "git-root-dir",
+        "color": "hex:56d4dd",
+        "bold": true,
+        "rawValue": true,
+        "metadata": {
+          "hide": "no-git"
+        }
       },
       {
-        "id": "gd",
+        "id": "g3",
         "type": "custom-text",
         "customText": " "
       },
       {
-        "id": "14",
-        "type": "weekly-usage",
-        "color": "hex:85c1dc",
-        "rawValue": true
-      },
-      {
-        "id": "e",
-        "type": "custom-text",
-        "customText": " ↻ ",
-        "color": "hex:6b7394"
-      },
-      {
-        "id": "15",
-        "type": "weekly-reset-timer",
-        "color": "hex:e5c890",
-        "rawValue": true
+        "id": "br",
+        "type": "git-branch",
+        "color": "hex:f1fa8c",
+        "bold": true,
+        "character": "·",
+        "metadata": {
+          "hide": "no-git"
+        }
       }
     ],
-    []
+    [
+      {
+        "id": "t1",
+        "type": "custom-text",
+        "customText": "Sessão ",
+        "color": "hex:c9ccd6"
+      },
+      {
+        "id": "su",
+        "type": "session-usage",
+        "color": "hex:c9ccd6",
+        "rawValue": true,
+        "numberFormat": {
+          "style": "whole"
+        }
+      },
+      {
+        "id": "t2",
+        "type": "custom-text",
+        "customText": " (reinicia ",
+        "color": "hex:c9ccd6"
+      },
+      {
+        "id": "rt",
+        "type": "reset-timer",
+        "color": "hex:c9ccd6",
+        "rawValue": true,
+        "metadata": {
+          "compact": "true"
+        }
+      },
+      {
+        "id": "t3",
+        "type": "custom-text",
+        "customText": ")   Semana ",
+        "color": "hex:c9ccd6"
+      },
+      {
+        "id": "wu",
+        "type": "weekly-usage",
+        "color": "hex:c9ccd6",
+        "rawValue": true,
+        "numberFormat": {
+          "style": "whole"
+        }
+      },
+      {
+        "id": "t4",
+        "type": "custom-text",
+        "customText": "   Fable ",
+        "color": "hex:c9ccd6"
+      },
+      {
+        "id": "fu",
+        "type": "fable-weekly-usage",
+        "color": "hex:c9ccd6",
+        "rawValue": true,
+        "numberFormat": {
+          "style": "whole"
+        }
+      }
+    ]
   ],
   "flexMode": "full",
   "compactThreshold": 60,
