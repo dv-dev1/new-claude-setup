@@ -29,7 +29,7 @@
         "customText": " 5h ",
         "color": "hex:1e1e2e",
         "bold": true,
-        "backgroundColor": "hex:50fa7b"
+        "backgroundColor": "hex:a6d189"
       },
       {
         "id": "gb",
@@ -39,7 +39,7 @@
       {
         "id": "11",
         "type": "session-usage",
-        "color": "hex:50fa7b",
+        "color": "hex:a6d189",
         "rawValue": true
       },
       {
