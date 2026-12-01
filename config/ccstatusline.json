@@ -12,7 +12,7 @@
       {
         "id": "s1",
         "type": "custom-text",
-        "customText": "  \u2502  ",
+        "customText": "  │  ",
         "color": "hex:4a5068"
       },
       {
@@ -24,25 +24,30 @@
       {
         "id": "s2",
         "type": "custom-text",
-        "customText": "  \u2502  ",
+        "customText": "  │  ",
         "color": "hex:4a5068"
       },
       {
         "id": "b",
         "type": "custom-text",
         "customText": "5h ",
-        "color": "hex:8b93a7"
+        "color": "hex:c099ff",
+        "bold": true
       },
       {
         "id": "11",
         "type": "session-usage",
         "color": "hex:e2e6f0",
-        "rawValue": true
+        "rawValue": true,
+        "metadata": {
+          "display": "slider",
+          "cursor": "true"
+        }
       },
       {
         "id": "c",
         "type": "custom-text",
-        "customText": "  \u21bb ",
+        "customText": "  ↻ ",
         "color": "hex:6b7394"
       },
       {
@@ -54,25 +59,30 @@
       {
         "id": "s3",
         "type": "custom-text",
-        "customText": "  \u2502  ",
+        "customText": "  │  ",
         "color": "hex:4a5068"
       },
       {
         "id": "d",
         "type": "custom-text",
         "customText": "7d ",
-        "color": "hex:8b93a7"
+        "color": "hex:c099ff",
+        "bold": true
       },
       {
         "id": "14",
         "type": "weekly-usage",
         "color": "hex:e2e6f0",
-        "rawValue": true
+        "rawValue": true,
+        "metadata": {
+          "display": "slider",
+          "cursor": "true"
+        }
       },
       {
         "id": "e",
         "type": "custom-text",
-        "customText": "  \u21bb ",
+        "customText": "  ↻ ",
         "color": "hex:6b7394"
       },
       {
@@ -98,7 +108,7 @@
   "powerline": {
     "enabled": false,
     "separators": [
-      "\ue0b0"
+      ""
     ],
     "separatorInvertBackground": [
       false
