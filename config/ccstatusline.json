@@ -27,9 +27,9 @@
         "id": "b",
         "type": "custom-text",
         "customText": " 5h ",
-        "color": "hex:1e1e2e",
-        "bold": true,
-        "backgroundColor": "hex:a6d189"
+        "color": "hex:a6d189",
+        "bold": false,
+        "backgroundColor": "hex:2a3326"
       },
       {
         "id": "gb",
@@ -51,7 +51,7 @@
       {
         "id": "12",
         "type": "reset-timer",
-        "color": "hex:f1fa8c",
+        "color": "hex:e5c890",
         "rawValue": true
       },
       {
@@ -64,9 +64,9 @@
         "id": "d",
         "type": "custom-text",
         "customText": " 7d ",
-        "color": "hex:1e1e2e",
-        "bold": true,
-        "backgroundColor": "hex:8be9fd"
+        "color": "hex:85c1dc",
+        "bold": false,
+        "backgroundColor": "hex:22323b"
       },
       {
         "id": "gd",
@@ -76,7 +76,7 @@
       {
         "id": "14",
         "type": "weekly-usage",
-        "color": "hex:8be9fd",
+        "color": "hex:85c1dc",
         "rawValue": true
       },
       {
@@ -88,7 +88,7 @@
       {
         "id": "15",
         "type": "weekly-reset-timer",
-        "color": "hex:f1fa8c",
+        "color": "hex:e5c890",
         "rawValue": true
       }
     ],
