@@ -5,7 +5,7 @@
       {
         "id": "1",
         "type": "model",
-        "color": "hex:ebdbb2",
+        "color": "hex:e2e6f0",
         "bold": true,
         "rawValue": true
       },
@@ -18,7 +18,7 @@
       {
         "id": "9",
         "type": "context-bar",
-        "color": "hex:4fd6be",
+        "color": "hex:c099ff",
         "rawValue": true
       },
       {
@@ -36,7 +36,7 @@
       {
         "id": "11",
         "type": "session-usage",
-        "color": "hex:ffd166",
+        "color": "hex:e2e6f0",
         "rawValue": true
       },
       {
@@ -66,7 +66,7 @@
       {
         "id": "14",
         "type": "weekly-usage",
-        "color": "hex:7ee0b5",
+        "color": "hex:e2e6f0",
         "rawValue": true
       },
       {
