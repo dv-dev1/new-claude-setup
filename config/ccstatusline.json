@@ -24,24 +24,16 @@
     ],
     [
       {
-        "id": "sp",
-        "type": "custom-text",
-        "customText": "\u2800",
-        "color": "hex:4a5068"
-      }
-    ],
-    [
-      {
         "id": "b",
         "type": "custom-text",
         "customText": "5h  ",
-        "color": "hex:c099ff",
+        "color": "hex:e2e6f0",
         "bold": true
       },
       {
         "id": "11",
         "type": "session-usage",
-        "color": "hex:e2e6f0",
+        "color": "hex:c099ff",
         "rawValue": true,
         "metadata": {
           "display": "progress-short",
@@ -70,13 +62,13 @@
         "id": "d",
         "type": "custom-text",
         "customText": "7d  ",
-        "color": "hex:c099ff",
+        "color": "hex:e2e6f0",
         "bold": true
       },
       {
         "id": "14",
         "type": "weekly-usage",
-        "color": "hex:e2e6f0",
+        "color": "hex:c099ff",
         "rawValue": true,
         "metadata": {
           "display": "progress-short",
@@ -95,7 +87,8 @@
         "color": "hex:e2e6f0",
         "rawValue": true
       }
-    ]
+    ],
+    []
   ],
   "flexMode": "full",
   "compactThreshold": 60,
